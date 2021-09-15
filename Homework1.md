@@ -1,0 +1,2 @@
+Welcome to the cantdoitbutmustdoit wiki!
+วิธีการทำการ deploy ในระบบ EC2 และ snapshot การทำมา
