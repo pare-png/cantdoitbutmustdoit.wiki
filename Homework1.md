@@ -16,5 +16,5 @@
 14. npm i
 15. npm run lint
 16. npm run dev
-วิธีการตั้งค่า post ของเราเองใน EC2
+## วิธีการตั้งค่า post ของเราเองใน EC2
 
