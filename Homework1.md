@@ -18,4 +18,4 @@ Welcome to the cantdoitbutmustdoit wiki!
 15. npm run lint
 16. npm run dev
 วิธีการตั้งค่า post ของเรสเองใน EC2
-
+![](file:///D:/year%203_1/cs360/jspaint/LINE_ALBUM_jspaint%20deploy%20(ec2)_210919_0.jpg)
