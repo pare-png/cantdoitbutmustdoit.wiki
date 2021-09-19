@@ -5,20 +5,20 @@
 3. sudo amazon-linux-extras install epel -y
 4. sudo yum -y --enablerepo=epel install nodejs npm
 5. sudo yum install git
-6. git clone 
-6. ls
-7. cd cantdoitbutmustdoit
-8. node -v
-9. npm -v
-10. curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.34.0/install.sh | bash
-11. . ~/.nvm/nvm.sh
-12. nvm install node
-13. npm -v
-14. npm i
-15. npm run lint
-16. npm run dev
+6. git clone https://github.com/pare-png/cantdoitbutmustdoit.git
+7. ls
+8. cd cantdoitbutmustdoit
+9. node -v
+10. npm -v
+11. curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.34.0/install.sh | bash
+12. . ~/.nvm/nvm.sh
+13. nvm install node
+14. npm -v
+15. npm i
+16. npm run lint
+17. npm run dev
 ## วิธีการตั้งค่า post ของเราเองใน EC2
 -Instances-> Security -> Security groups ->Edit inbound rules -> Add rule ->Type : customTCP -> save
                                                                             post range :8080
                                                                             Source : custom
--เปิดแท็บบน google + copy PublicIPv4 address
+-เปิดแท็บบน google + copy PublicIPv4 address:8080 
