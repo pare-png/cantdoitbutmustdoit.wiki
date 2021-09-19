@@ -23,4 +23,4 @@
                                                                             Source : custom
 -เปิดแท็บบน google + copy PublicIPv4 address:8080 
 
-![](https://github.com/pare-png/cantdoitbutmustdoit/tree/main/wiki_images)
+![](https://github.com/pare-png/cantdoitbutmustdoit/tree/main/wiki_images/1.jpeg)
