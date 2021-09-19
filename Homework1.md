@@ -1,6 +1,6 @@
 ## วิธีการทำการ deploy ในระบบ EC2 
 คำสั่งที่ใช้ใน command line
-1. เข้า ec2
+1. เชื่อมต่อ shell server แบบเข้ารหัสความปลอดภัยของ ec2
 2. sudo yum update -y
 3. sudo amazon-linux-extras install epel -y
 4. sudo yum -y --enablerepo=epel install nodejs npm
