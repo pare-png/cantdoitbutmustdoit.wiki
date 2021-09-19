@@ -25,4 +25,3 @@
 
 
 
-![](file:///C:/Users/Natchaya.wic/Downloads/LINE_ALBUM_jspaint-deploy-_ec2__210919_18.webp)
