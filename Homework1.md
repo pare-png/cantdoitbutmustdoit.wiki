@@ -1,5 +1,4 @@
-Welcome to the cantdoitbutmustdoit wiki!
-วิธีการทำการ deploy ในระบบ EC2 
+##วิธีการทำการ deploy ในระบบ EC2 
 การที่ใช้คำสั่ง
 1. เข้า ec2
 2. sudo yum update -y
