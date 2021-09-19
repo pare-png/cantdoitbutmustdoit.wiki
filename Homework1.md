@@ -14,7 +14,7 @@
 12. . ~/.nvm/nvm.sh
 13. nvm install node
 14. npm -v
-15. npm i จากนั้นดูที่ => วิธีการตั้งค่า port ของเราเองใน EC2
+15. npm i จากนั้นดูที่ => **วิธีการตั้งค่า port ของเราเองใน EC2**
 16. npm run lint
 17. npm run dev
 ## วิธีการตั้งค่า port ของเราเองใน EC2
