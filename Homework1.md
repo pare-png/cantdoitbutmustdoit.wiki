@@ -15,9 +15,10 @@
 13. nvm install node
 14. npm -v
 15. npm i
+จากนั้นดูที่ => วิธีการตั้งค่า port ของเราเองใน EC2
 16. npm run lint
 17. npm run dev
-## วิธีการตั้งค่า post ของเราเองใน EC2
+## วิธีการตั้งค่า port ของเราเองใน EC2
 -Instances-> Security -> Security groups ->Edit inbound rules -> Add rule ->Type : customTCP -> save
                                                                             post range :8080
                                                                             Source : custom
