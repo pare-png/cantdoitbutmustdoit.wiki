@@ -21,7 +21,7 @@
 -Instances-> Security -> Security groups ->Edit inbound rules -> Add rule ->Type : customTCP -> save
                                                                             post range :8080
                                                                             Source : custom
--เปิดแท็บบน google + copy PublicIPv4 address:8080 
+-เปิดแท็บบน google + copy PublicIPv4 address จากนั้นวางลิงก์ ต่อด้วย :8080 
 
 ![](https://github.com/pare-png/cantdoitbutmustdoit/blob/main/wiki_images/1.jpeg)
 ![](https://github.com/pare-png/cantdoitbutmustdoit/blob/main/wiki_images/2.jpeg)
