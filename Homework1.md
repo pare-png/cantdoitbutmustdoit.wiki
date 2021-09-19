@@ -22,3 +22,7 @@
                                                                             post range :8080
                                                                             Source : custom
 -เปิดแท็บบน google + copy PublicIPv4 address:8080 
+
+
+
+![](file:///C:/Users/Natchaya.wic/Downloads/LINE_ALBUM_jspaint-deploy-_ec2__210919_18.webp)
