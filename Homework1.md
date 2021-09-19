@@ -17,4 +17,5 @@ Welcome to the cantdoitbutmustdoit wiki!
 14. npm i
 15. npm run lint
 16. npm run dev
+วิธีการตั้งค่า post ของเรสเองใน EC2
 
