@@ -23,4 +23,22 @@
                                                                             Source : custom
 -เปิดแท็บบน google + copy PublicIPv4 address:8080 
 
-![](https://github.com/pare-png/cantdoitbutmustdoit/tree/main/wiki_images/1.jpeg)
+![](https://github.com/pare-png/cantdoitbutmustdoit/blob/main/wiki_images/1.jpeg)
+![](https://github.com/pare-png/cantdoitbutmustdoit/blob/main/wiki_images/2.jpeg)
+![](https://github.com/pare-png/cantdoitbutmustdoit/blob/main/wiki_images/3.jpeg)
+![](https://github.com/pare-png/cantdoitbutmustdoit/blob/main/wiki_images/4.jpeg)
+![](https://github.com/pare-png/cantdoitbutmustdoit/blob/main/wiki_images/5.jpeg)
+![](https://github.com/pare-png/cantdoitbutmustdoit/blob/main/wiki_images/6.jpeg)
+![](https://github.com/pare-png/cantdoitbutmustdoit/blob/main/wiki_images/7.jpeg)
+![](https://github.com/pare-png/cantdoitbutmustdoit/blob/main/wiki_images/8.jpeg)
+![](https://github.com/pare-png/cantdoitbutmustdoit/blob/main/wiki_images/9.jpeg)
+![](https://github.com/pare-png/cantdoitbutmustdoit/blob/main/wiki_images/10.jpeg)
+![](https://github.com/pare-png/cantdoitbutmustdoit/blob/main/wiki_images/11.jpeg)
+![](https://github.com/pare-png/cantdoitbutmustdoit/blob/main/wiki_images/12.jpeg)
+![](https://github.com/pare-png/cantdoitbutmustdoit/blob/main/wiki_images/13.jpeg)
+![](https://github.com/pare-png/cantdoitbutmustdoit/blob/main/wiki_images/14.jpeg)
+![](https://github.com/pare-png/cantdoitbutmustdoit/blob/main/wiki_images/15.jpeg)
+![](https://github.com/pare-png/cantdoitbutmustdoit/blob/main/wiki_images/16.jpeg)
+![](https://github.com/pare-png/cantdoitbutmustdoit/blob/main/wiki_images/17.jpeg)
+![](https://github.com/pare-png/cantdoitbutmustdoit/blob/main/wiki_images/18.jpeg)
+![](https://github.com/pare-png/cantdoitbutmustdoit/blob/main/wiki_images/19.jpeg)
