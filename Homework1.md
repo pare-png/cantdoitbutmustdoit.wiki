@@ -1,5 +1,5 @@
 ## วิธีการทำการ deploy ในระบบ EC2 
-การที่ใช้คำสั่ง
+คำสั่งที่ใช้ใน command line
 1. เข้า ec2
 2. sudo yum update -y
 3. sudo amazon-linux-extras install epel -y
