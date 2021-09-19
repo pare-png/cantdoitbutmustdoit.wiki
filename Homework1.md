@@ -42,3 +42,4 @@
 ![](https://github.com/pare-png/cantdoitbutmustdoit/blob/main/wiki_images/17.jpeg)
 ![](https://github.com/pare-png/cantdoitbutmustdoit/blob/main/wiki_images/18.jpeg)
 ![](https://github.com/pare-png/cantdoitbutmustdoit/blob/main/wiki_images/19.jpeg)
+![](https://github.com/pare-png/cantdoitbutmustdoit/blob/main/wiki_images/20.jpeg)
