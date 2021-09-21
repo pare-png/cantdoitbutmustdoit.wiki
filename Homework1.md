@@ -14,9 +14,9 @@
 12. . ~/.nvm/nvm.sh
 13. nvm install node
 14. npm -v
-15. npm i จากนั้นดูที่ => **วิธีการตั้งค่า port ของเราเองใน EC2** ข้อ 1
+15. npm i จากนั้นดูที่ => **วิธีการตั้งค่า port ของเราเองใน EC2** - ข้อ 1
 16. npm run lint
-17. npm run dev => **วิธีการตั้งค่า port ของเราเองใน EC2** ข้อ 2
+17. npm run dev => **วิธีการตั้งค่า port ของเราเองใน EC2** - ข้อ 2
 ## วิธีการตั้งค่า port ของเราเองใน EC2
 1. -Instances-> Security -> Security groups ->Edit inbound rules -> Add rule ->Type : custom TCP                                                                 , port range :8080, Source : custom -> save
 2. เปิดแท็บบน google + copy PublicIPv4 address จากนั้นวางลิงก์ ต่อด้วย :8080 
