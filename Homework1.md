@@ -18,7 +18,7 @@
 16. npm run lint
 17. npm run dev => **วิธีการตั้งค่า port ของเราเองใน EC2** - ข้อ 2
 ## วิธีการตั้งค่า port ของเราเองใน EC2
-### 1. Instances -> Security -> Security groups ->Edit inbound rules -> Add rule ->Type : custom TCP                                                                 , port range :8080, Source : Anywhere-IPv4, CIDR blocks : 0.0.0.0/0 -> save
+1. Instances -> Security -> Security groups ->Edit inbound rules -> Add rule ->Type : custom TCP                                                                 , port range :8080, Source : Anywhere-IPv4, CIDR blocks : 0.0.0.0/0 -> save
   
 ![](https://github.com/pare-png/cantdoitbutmustdoit/blob/d1cb765971679887e457437322fe0b6670fa0d0c/wiki_images/21.jpg)
   
@@ -38,7 +38,8 @@
   
 ![](https://github.com/pare-png/cantdoitbutmustdoit/blob/d1cb765971679887e457437322fe0b6670fa0d0c/wiki_images/29.jpg)
   
-### 2. Instance ID -> copy PublicIPv4 address + เปิดแท็บบน google จากนั้นวาง PublicIPv4 address ต่อด้วย :8080
+  
+2. Instance ID -> copy PublicIPv4 address + เปิดแท็บบน google จากนั้นวาง PublicIPv4 address ต่อด้วย :8080
    
 ![](https://github.com/pare-png/cantdoitbutmustdoit/blob/d1cb765971679887e457437322fe0b6670fa0d0c/wiki_images/30.jpg)
   
