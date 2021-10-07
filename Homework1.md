@@ -41,6 +41,7 @@
   
 2. Instance ID -> copy PublicIPv4 address + เปิดแท็บบน google จากนั้นวาง PublicIPv4 address ต่อด้วย :8080
    
+  
 ![](https://github.com/pare-png/cantdoitbutmustdoit/blob/d1cb765971679887e457437322fe0b6670fa0d0c/wiki_images/30.jpg)
   
 ![](https://github.com/pare-png/cantdoitbutmustdoit/blob/d1cb765971679887e457437322fe0b6670fa0d0c/wiki_images/31.jpg)
