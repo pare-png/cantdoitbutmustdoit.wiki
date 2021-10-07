@@ -19,6 +19,7 @@
 17. npm run dev => **วิธีการตั้งค่า port ของเราเองใน EC2** - ข้อ 2
 ## วิธีการตั้งค่า port ของเราเองใน EC2
 1. Instances -> Security -> Security groups ->Edit inbound rules -> Add rule ->Type : custom TCP                                                                 , port range :8080, Source : Anywhere-IPv4, CIDR blocks : 0.0.0.0/0 -> save
+
 2. Instance ID -> copy PublicIPv4 address + เปิดแท็บบน google จากนั้นวาง PublicIPv4 address ต่อด้วย :8080 
 
 
