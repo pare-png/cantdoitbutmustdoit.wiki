@@ -30,14 +30,16 @@
 ![](https://github.com/pare-png/cantdoitbutmustdoit/blob/d1cb765971679887e457437322fe0b6670fa0d0c/wiki_images/28.jpg)
 ![](https://github.com/pare-png/cantdoitbutmustdoit/blob/d1cb765971679887e457437322fe0b6670fa0d0c/wiki_images/29.jpg)
   
-2. Instance ID -> copy PublicIPv4 address + เปิดแท็บบน google จากนั้นวาง PublicIPv4 address ต่อด้วย :8080 
+2. Instance ID -> copy PublicIPv4 address + เปิดแท็บบน google จากนั้นวาง PublicIPv4 address ต่อด้วย :8080
+   
 ![](https://github.com/pare-png/cantdoitbutmustdoit/blob/d1cb765971679887e457437322fe0b6670fa0d0c/wiki_images/30.jpg)
 ![](https://github.com/pare-png/cantdoitbutmustdoit/blob/d1cb765971679887e457437322fe0b6670fa0d0c/wiki_images/31.jpg)
 ![](https://github.com/pare-png/cantdoitbutmustdoit/blob/d1cb765971679887e457437322fe0b6670fa0d0c/wiki_images/32.jpg)
   
 ## Deploy and Result
 ![](https://github.com/pare-png/cantdoitbutmustdoit/blob/main/wiki_images/1.jpeg)
-![](https://github.com/pare-png/cantdoitbutmustdoit/blob/main/wiki_images/2.jpeg)
+  
+![](https://github.com/pare-png/cantdoitbutmustdoit/blob/main/wiki_images/2.jpeg)  
 ![](https://github.com/pare-png/cantdoitbutmustdoit/blob/main/wiki_images/3.jpeg)
 ![](https://github.com/pare-png/cantdoitbutmustdoit/blob/main/wiki_images/4.jpeg)
 ![](https://github.com/pare-png/cantdoitbutmustdoit/blob/main/wiki_images/5.jpeg)
