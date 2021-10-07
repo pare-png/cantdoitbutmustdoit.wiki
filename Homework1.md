@@ -32,7 +32,7 @@
   
 ![](https://github.com/pare-png/cantdoitbutmustdoit/blob/d1cb765971679887e457437322fe0b6670fa0d0c/wiki_images/26.jpg)
   
-![](https://github.com/pare-png/cantdoitbutmustdoit/blob/d1cb765971679887e457437322fe0b6670fa0d0c/wiki_images/27.jpg)
+![](https://github.com/pare-png/cantdoitbutmustdoit/blob/54eeb1331d5cd63db35ca2a74c8e0e9b54d26037/wiki_images/27.jpg)
   
 ![](https://github.com/pare-png/cantdoitbutmustdoit/blob/d1cb765971679887e457437322fe0b6670fa0d0c/wiki_images/28.jpg)
   
