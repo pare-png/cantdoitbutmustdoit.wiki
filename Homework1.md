@@ -21,40 +21,70 @@
 1. Instances -> Security -> Security groups ->Edit inbound rules -> Add rule ->Type : custom TCP                                                                 , port range :8080, Source : Anywhere-IPv4, CIDR blocks : 0.0.0.0/0 -> save
   
 ![](https://github.com/pare-png/cantdoitbutmustdoit/blob/d1cb765971679887e457437322fe0b6670fa0d0c/wiki_images/21.jpg)
+  
 ![](https://github.com/pare-png/cantdoitbutmustdoit/blob/d1cb765971679887e457437322fe0b6670fa0d0c/wiki_images/22.jpg)
+  
 ![](https://github.com/pare-png/cantdoitbutmustdoit/blob/d1cb765971679887e457437322fe0b6670fa0d0c/wiki_images/23.jpg)
+  
 ![](https://github.com/pare-png/cantdoitbutmustdoit/blob/d1cb765971679887e457437322fe0b6670fa0d0c/wiki_images/24.jpg)
+  
 ![](https://github.com/pare-png/cantdoitbutmustdoit/blob/d1cb765971679887e457437322fe0b6670fa0d0c/wiki_images/25.jpg)
+  
 ![](https://github.com/pare-png/cantdoitbutmustdoit/blob/d1cb765971679887e457437322fe0b6670fa0d0c/wiki_images/26.jpg)
+  
 ![](https://github.com/pare-png/cantdoitbutmustdoit/blob/d1cb765971679887e457437322fe0b6670fa0d0c/wiki_images/27.jpg)
+  
 ![](https://github.com/pare-png/cantdoitbutmustdoit/blob/d1cb765971679887e457437322fe0b6670fa0d0c/wiki_images/28.jpg)
+  
 ![](https://github.com/pare-png/cantdoitbutmustdoit/blob/d1cb765971679887e457437322fe0b6670fa0d0c/wiki_images/29.jpg)
   
 2. Instance ID -> copy PublicIPv4 address + เปิดแท็บบน google จากนั้นวาง PublicIPv4 address ต่อด้วย :8080
    
 ![](https://github.com/pare-png/cantdoitbutmustdoit/blob/d1cb765971679887e457437322fe0b6670fa0d0c/wiki_images/30.jpg)
+  
 ![](https://github.com/pare-png/cantdoitbutmustdoit/blob/d1cb765971679887e457437322fe0b6670fa0d0c/wiki_images/31.jpg)
+  
 ![](https://github.com/pare-png/cantdoitbutmustdoit/blob/d1cb765971679887e457437322fe0b6670fa0d0c/wiki_images/32.jpg)
+  
   
 ## Deploy and Result
 ![](https://github.com/pare-png/cantdoitbutmustdoit/blob/main/wiki_images/1.jpeg)
   
-![](https://github.com/pare-png/cantdoitbutmustdoit/blob/main/wiki_images/2.jpeg)  
+![](https://github.com/pare-png/cantdoitbutmustdoit/blob/main/wiki_images/2.jpeg)
+  
 ![](https://github.com/pare-png/cantdoitbutmustdoit/blob/main/wiki_images/3.jpeg)
+  
 ![](https://github.com/pare-png/cantdoitbutmustdoit/blob/main/wiki_images/4.jpeg)
+  
 ![](https://github.com/pare-png/cantdoitbutmustdoit/blob/main/wiki_images/5.jpeg)
+  
 ![](https://github.com/pare-png/cantdoitbutmustdoit/blob/main/wiki_images/6.jpeg)
+  
 ![](https://github.com/pare-png/cantdoitbutmustdoit/blob/main/wiki_images/7.jpeg)
+  
 ![](https://github.com/pare-png/cantdoitbutmustdoit/blob/main/wiki_images/8.jpeg)
+  
 ![](https://github.com/pare-png/cantdoitbutmustdoit/blob/main/wiki_images/9.jpeg)
+  
 ![](https://github.com/pare-png/cantdoitbutmustdoit/blob/main/wiki_images/10.jpeg)
+  
 ![](https://github.com/pare-png/cantdoitbutmustdoit/blob/main/wiki_images/11.jpeg)
+  
 ![](https://github.com/pare-png/cantdoitbutmustdoit/blob/main/wiki_images/12.jpeg)
+  
 ![](https://github.com/pare-png/cantdoitbutmustdoit/blob/main/wiki_images/13.jpeg)
+  
 ![](https://github.com/pare-png/cantdoitbutmustdoit/blob/main/wiki_images/14.jpeg)
+  
 ![](https://github.com/pare-png/cantdoitbutmustdoit/blob/main/wiki_images/15.jpeg)
+  
 ![](https://github.com/pare-png/cantdoitbutmustdoit/blob/main/wiki_images/16.jpeg)
+  
 ![](https://github.com/pare-png/cantdoitbutmustdoit/blob/main/wiki_images/17.jpeg)
+  
 ![](https://github.com/pare-png/cantdoitbutmustdoit/blob/main/wiki_images/18.jpeg)
+  
 ![](https://github.com/pare-png/cantdoitbutmustdoit/blob/main/wiki_images/19.jpeg)
+  
 ![](https://github.com/pare-png/cantdoitbutmustdoit/blob/main/wiki_images/20.jpeg)
+  
