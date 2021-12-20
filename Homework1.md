@@ -1,19 +1,19 @@
 ## วิธีการทำการ deploy ในระบบ EC2 
 คำสั่งที่ใช้ใน command line
-1. เชื่อมต่อ shell server แบบเข้ารหัสความปลอดภัยของ ec2
-2. sudo yum update -y
-3. sudo amazon-linux-extras install epel -y
-4. sudo yum -y --enablerepo=epel install nodejs npm
-5. sudo yum install git
-6. git clone https://github.com/pare-png/cantdoitbutmustdoit.git
-7. ls
-8. cd cantdoitbutmustdoit
-9. node -v
-10. npm -v
-11. curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.34.0/install.sh | bash
+1. ssh เชื่อมต่อ shell server แบบเข้ารหัสความปลอดภัยของ ec2
+2. sudo yum update -y คือ การ update ระบบ
+3. sudo amazon-linux-extras install epel -y คือ การติดตั้งระบบปฏิบัติการ Linux จาก Amazon Web Services (AWS) และ Extra Packages สำหรับ Enterprise Linux
+4. sudo yum -y --enablerepo=epel install nodejs npm คือ การติดตั้ง node.js บน EC2
+5. sudo yum install git คือ การติดตั้ง git
+6. git clone https://github.com/pare-png/cantdoitbutmustdoit.git คือ git clone เป็นการก้อปปี้โปรเจคจำลอง เรียกว่า local repository มาจากโปรเจคหลักที่เรียกว่า remote repository โดยเราจะสามารถเปลี่ยนแปลงไฟล์ในโปรเจคจำลองนี้ได้โดยที่ไม่กระทบโปรเจคหลัก 
+7. ls คือ คำสั่งที่เเสดงข้อมูลภายใน Directory
+8. cd cantdoitbutmustdoit คือ ถ้าพิมพ์ cd ตามด้วย path ก็คือจะเปลี่ยนจาก directory ปัจจุบันไปยัง path นั้น ๆ
+9. node -v คือ การเช็ค version ของ  node
+10. npm -v คือ การเช็ค version ของ npm หรือ Node Package Manager เป็นเครื่องมือในการจัดการกับ package ของ Node.js โปรเจค ซึ่งถูกเขียนด้วยภาษา JavaScript
+11. curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.34.0/install.sh | bash คือ curl เป็นเครื่องมือแบบไม่ต้องมีหน้า Graphic User Interface ที่เอาไว้รับ/ส่งข้อมูลจาก Server ผ่านโปรโตคอลต่างๆ
 12. . ~/.nvm/nvm.sh
-13. nvm install node
-14. npm -v
+13. nvm install node คือ การติดตั้ง node.js (nvm ย่อมาจาก Node Version Manager)
+14. npm -v คือ การเช็ค version ของ npm หรือ Node Package Manager เป็นเครื่องมือในการจัดการกับ package ของ Node.js โปรเจค ซึ่งถูกเขียนด้วยภาษา JavaScript
 15. npm i จากนั้นดูที่ => **วิธีการตั้งค่า port ของเราเองใน EC2** - ข้อ 1
 16. npm run lint
 17. npm run dev => **วิธีการตั้งค่า port ของเราเองใน EC2** - ข้อ 2
