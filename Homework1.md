@@ -11,13 +11,13 @@
 9. node -v คือ การเช็ค version ของ  node
 10. npm -v คือ การเช็ค version ของ npm หรือ Node Package Manager เป็นเครื่องมือในการจัดการกับ package ของ Node.js โปรเจค ซึ่งถูกเขียนด้วยภาษา JavaScript
 11. curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.34.0/install.sh | bash คือ curl เป็นเครื่องมือแบบไม่ต้องมีหน้า Graphic User Interface ที่เอาไว้รับ/ส่งข้อมูลจาก Server ผ่านโปรโตคอลต่างๆ
-12. . ~/.nvm/nvm.sh คือ
+12. . ~/.nvm/nvm.sh คือ เรียกรัน bash script เพื่อทำการติดตั้ง nvm หรือ อัปเดต
 13. nvm install node คือ การติดตั้ง node.js (nvm ย่อมาจาก Node Version Manager)
 14. npm -v คือ การเช็ค version ของ npm หรือ Node Package Manager เป็นเครื่องมือในการจัดการกับ package ของ Node.js โปรเจค ซึ่งถูกเขียนด้วยภาษา JavaScript
 15. npm i คือ การติดตั้ง npm หรือ Node Package Manager เป็นตัวที่ใช้ในการ ติดตั้ง อัปเดต ลบ หรือจัดการแพ็กเกจ หรือโมดูลต่าง ๆ ที่เกี่ยวข้องกับ Node.js (i ย่อมาจาก install)
     จากนั้นดูที่ **วิธีการตั้งค่า port ของเราเองใน EC2** - ข้อ 1
-16. npm run lint คือ
-17. npm run dev คือ
+16. npm run lint คือ การรัน ตัว eslint ที่เป็นเครื่องมือที่ช่วยการวิเคราะห์โครงสร้างของ Code ซึ่งมักใช้เพื่อค้นหารูปแบบของปัญหาที่อาจะเกิดขึ้น
+17. npm run dev คือ การเรียกคำสั่งรัน เพื่อ build web application อย่างคร่าวๆ ที่ยังไม่เป็น product
     จากนั้นดูที่ **วิธีการตั้งค่า port ของเราเองใน EC2** - ข้อ 2
 ## วิธีการตั้งค่า port ของเราเองใน EC2
 1. Instances -> Security -> Security groups ->Edit inbound rules -> Add rule ->Type : custom TCP                                                                 , port range : 8080, Source : Anywhere-IPv4, CIDR blocks : 0.0.0.0/0 -> save
