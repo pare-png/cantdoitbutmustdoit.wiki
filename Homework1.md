@@ -1,4 +1,4 @@
-## วิธีการทำการ deploy ในระบบ EC2 
+## วิธีการทำการ Deploy แบบ Manual ในระบบ EC2 
 คำสั่งที่ใช้ใน command line
 1. ssh เชื่อมต่อ shell server แบบเข้ารหัสความปลอดภัยของ ec2
 2. sudo yum update -y คือ การ update ระบบ
